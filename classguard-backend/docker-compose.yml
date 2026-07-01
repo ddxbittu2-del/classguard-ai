@@ -1,0 +1,30 @@
+# ClassGuard AI — local/dev orchestration.
+#
+# Uses your existing .env (GEMINI_API_KEY, JWT_SECRET, MONGODB_URL, etc.).
+# By default the API talks to your MongoDB Atlas cluster from .env. To run a
+# fully-local MongoDB instead, uncomment the `mongo` service and set
+# MONGODB_URL=mongodb://mongo:27017 in .env.
+
+services:
+  api:
+    build: .
+    container_name: classguard-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    restart: unless-stopped
+    # depends_on:
+    #   - mongo
+
+  # mongo:
+  #   image: mongo:7
+  #   container_name: classguard-mongo
+  #   ports:
+  #     - "27017:27017"
+  #   volumes:
+  #     - mongo_data:/data/db
+  #   restart: unless-stopped
+
+# volumes:
+#   mongo_data:

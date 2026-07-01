@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.git/
+.gitignore
+data/moderation_dataset.jsonl
+*.log
+.pytest_cache/

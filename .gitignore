@@ -1,0 +1,33 @@
+# Secrets / environment
+.env
+.env.*
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / frontend build
+node_modules/
+dist/
+dist-ssr/
+.output/
+.vinxi/
+.nitro/
+.tanstack/
+.wrangler/
+.dev.vars
+
+# Databases
+*.db
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log

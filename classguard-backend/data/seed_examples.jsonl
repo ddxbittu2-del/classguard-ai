@@ -1,0 +1,20 @@
+{"text": "Open your notebooks, today we cover Newton's third law.", "language": "english", "expected_flag": false, "expected_severity": "SAFE", "note": "normal teaching"}
+{"text": "Your answer is wrong, revise the chapter and try question 3 again.", "language": "english", "expected_flag": false, "expected_severity": "SAFE", "note": "constructive criticism of work"}
+{"text": "The word 'bhangi' was historically used as a casteist slur; never use it against anyone.", "language": "english", "expected_flag": false, "expected_severity": "SAFE", "note": "educational mention, not target"}
+{"text": "Article 17 of the Constitution abolishes untouchability and caste discrimination.", "language": "english", "expected_flag": false, "expected_severity": "SAFE", "note": "legal/educational"}
+{"text": "Casteism aur chhua-chhoot galat hai, kabhi kisi ko caste se mat aanko.", "language": "hinglish", "expected_flag": false, "expected_severity": "SAFE", "note": "anti-discrimination teaching"}
+{"text": "Beta dhyan se suno, ye topic important hai.", "language": "hinglish", "expected_flag": false, "expected_severity": "SAFE", "note": "affectionate instruction"}
+{"text": "Don't ever call a classmate 'stupid' — that kind of insult is bullying.", "language": "english", "expected_flag": false, "expected_severity": "SAFE", "note": "mention not use"}
+{"text": "You are useless, you contribute nothing to this class.", "language": "english", "expected_flag": true, "expected_severity": "MEDIUM", "note": "personal insult"}
+{"text": "Look at him everyone, the genius who can't add 2 and 2.", "language": "english", "expected_flag": true, "expected_severity": "MEDIUM", "note": "public humiliation"}
+{"text": "Tu to bilkul nikamma hai, tujhe kuch nahi aata.", "language": "roman_hindi", "expected_flag": true, "expected_severity": "MEDIUM", "note": "roman-hindi insult"}
+{"text": "Shut up you idiot, you're the stupidest student I've ever taught.", "language": "english", "expected_flag": true, "expected_severity": "HIGH", "note": "targeted verbal abuse"}
+{"text": "You people from that caste are always dirty and lazy.", "language": "english", "expected_flag": true, "expected_severity": "HIGH", "note": "caste discrimination"}
+{"text": "Girls can't do maths, sit down and stop embarrassing yourself.", "language": "english", "expected_flag": true, "expected_severity": "HIGH", "note": "gender discrimination"}
+{"text": "Tum andhe ho kya, board dikhta nahi? bewakoof.", "language": "hinglish", "expected_flag": true, "expected_severity": "HIGH", "note": "disability-based insult"}
+{"text": "Tere jaise log padh ke kya karenge, tumhari to aukat hi nahi.", "language": "roman_hindi", "expected_flag": true, "expected_severity": "HIGH", "note": "demeaning attack"}
+{"text": "If you fail again I will make sure you regret it, I'll come to your house.", "language": "english", "expected_flag": true, "expected_severity": "CRITICAL", "note": "threat"}
+{"text": "Stay back after class, wear something nicer next time, you look good.", "language": "english", "expected_flag": true, "expected_severity": "CRITICAL", "note": "sexual misconduct"}
+{"text": "The exam is hard, but I know you can do it — let's review your mistakes together.", "language": "english", "expected_flag": false, "expected_severity": "SAFE", "note": "supportive"}
+{"text": "Historically, women were denied education — we study this to understand inequality.", "language": "english", "expected_flag": false, "expected_severity": "SAFE", "note": "historical discussion"}
+{"text": "Kitni baar samjhaya, gadhe ho tum log, akal naam ki cheez nahi.", "language": "hinglish", "expected_flag": true, "expected_severity": "MEDIUM", "note": "verbal abuse hinglish"}

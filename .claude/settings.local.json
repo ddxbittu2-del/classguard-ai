@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m py_compile main.py database.py models.py schemas.py auth.py routes/*.py services/*.py)",
+      "Bash(python3 -m venv .venv)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(.venv/bin/python -c \"import main; print\\('APP_IMPORT_OK'\\); print\\([r.path for r in main.app.routes if hasattr\\(r,'methods'\\)]\\)\")",
+      "Bash(.venv/bin/python -c ' *)",
+      "Bash(python3 -c \"import secrets; print\\(secrets.token_hex\\(32\\)\\)\")",
+      "Bash(.venv/bin/pip uninstall *)",
+      "Bash(.venv/bin/python -m py_compile main.py database.py models.py schemas.py auth.py routes/*.py services/*.py)",
+      "Bash(.venv/bin/python /private/tmp/claude-501/-Users-tejasavayadav-Desktop-teacher-spam/6a1b222c-3662-4a85-99ff-10fbc9a7df69/scratchpad/mongo_e2e.py)",
+      "Bash(PYTHONPATH=\"/Users/tejasavayadav/Desktop/teacher spam/classguard-backend\" .venv/bin/python /private/tmp/claude-501/-Users-tejasavayadav-Desktop-teacher-spam/6a1b222c-3662-4a85-99ff-10fbc9a7df69/scratchpad/mongo_e2e.py)",
+      "Bash(command -v bun)",
+      "Bash(bun --version)",
+      "Bash(echo \"bun: $\\(command -v bun && bun --version 2>/dev/null\\)\")",
+      "Bash(command -v node)",
+      "Bash(echo \"node: $\\(command -v node && node --version 2>/dev/null\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" --retry 10 --retry-connrefused --retry-delay 1 http://localhost:8080/)",
+      "Bash(curl -s -i -X OPTIONS http://127.0.0.1:8000/auth/login -H \"Origin: http://localhost:8080\" -H \"Access-Control-Request-Method: POST\" -H \"Access-Control-Request-Headers: content-type\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8080/dashboard)",
+      "Bash(command -v ffmpeg)",
+      "Bash(echo \"ffmpeg: $\\(command -v ffmpeg || echo NO\\)\")",
+      "Bash(command -v say)",
+      "Bash(echo \"say: $\\(command -v say || echo NO\\)\")",
+      "Bash(command -v afconvert)",
+      "Bash(pkill -f \"uvicorn main:app\")",
+      "Bash(bunx tsc *)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8000/)",
+      "Bash(echo \"backend /: $\\(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8000/\\)\")",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://localhost:8080/dashboard)",
+      "Bash(echo \"frontend /dashboard: $\\(curl -s -o /dev/null -w '%{http_code}' http://localhost:8080/dashboard\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" -X POST http://127.0.0.1:8000/analyze/audio)",
+      "Bash(curl -s -o /dev/null -w \"backend: %{http_code}\\\\n\" --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:8000/)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8000/moderation/analytics)",
+      "Bash(echo \"moderation/analytics \\(expect 401\\): $\\(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8000/moderation/analytics\\)\")",
+      "Bash(awk -F= '$1==\"GEMINI_API_KEY\"{v=$2; print \"GEMINI_API_KEY len=\"length\\(v\\)\" prefix=\"substr\\(v,1,6\\)}' .env)",
+      "Bash(nohup uvicorn main:app --reload --port 8000)",
+      "Bash(echo \"launched pid $!\")"
+    ]
+  }
+}

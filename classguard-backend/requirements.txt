@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+motor
+pymongo[srv]
+dnspython
+certifi
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt<4.1
+httpx
+python-multipart
+python-dotenv
+pydantic[email]
+pytest

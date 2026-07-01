@@ -1,0 +1,150 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(0.18 0.03 260);    /* #0a0e1a */
+  --foreground: oklch(0.96 0.01 250);    /* #f1f5f9 */
+  --surface: oklch(0.22 0.03 260);       /* #111827 */
+  --card: oklch(0.26 0.035 260);         /* #1a2235 */
+  --border: oklch(0.32 0.035 260);       /* #1e2d45 */
+  --input: oklch(0.32 0.035 260);
+  --ring: oklch(0.62 0.18 256);
+  --primary: oklch(0.62 0.18 256);       /* #3b82f6 */
+  --primary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.28 0.03 260);
+  --muted-foreground: oklch(0.65 0.02 256); /* #64748b */
+  --accent: oklch(0.32 0.04 260);
+  --accent-foreground: oklch(0.96 0.01 250);
+  --danger: oklch(0.65 0.22 25);         /* #ef4444 */
+  --warning: oklch(0.78 0.16 70);        /* #f59e0b */
+  --success: oklch(0.7 0.16 160);        /* #10b981 */
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html, body, #root { height: 100%; }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+@utility cg-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+@utility cg-input {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  padding: 0.625rem 0.875rem;
+  color: var(--color-foreground);
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  &:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px color-mix(in oklch, var(--color-primary) 25%, transparent);
+  }
+}
+
+@utility cg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  padding: 0.625rem 1rem;
+  font-weight: 600;
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+  transition: filter 0.15s, transform 0.05s;
+  &:hover { filter: brightness(1.1); }
+  &:active { transform: translateY(1px); }
+  &:disabled { opacity: 0.6; cursor: not-allowed; }
+}
+
+@utility cg-btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  padding: 0.625rem 1rem;
+  font-weight: 600;
+  background-color: var(--color-danger);
+  color: white;
+  &:hover { filter: brightness(1.1); }
+}
+
+@utility cg-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.875rem;
+  font-weight: 500;
+  background-color: transparent;
+  color: var(--color-foreground);
+  border: 1px solid var(--color-border);
+  &:hover { background-color: var(--color-accent); }
+}
+
+@keyframes cg-pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.15); }
+}
+
+@keyframes cg-slide-in {
+  from { opacity: 0; transform: translateY(-12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cg-flash-red {
+  0% { background-color: color-mix(in oklch, var(--color-danger) 25%, transparent); }
+  100% { background-color: transparent; }
+}
+
+@utility animate-pulse-dot {
+  animation: cg-pulse-dot 1.2s ease-in-out infinite;
+}
+
+@utility animate-slide-in {
+  animation: cg-slide-in 0.3s ease-out;
+}
+
+@utility animate-flash-red {
+  animation: cg-flash-red 0.6s ease-out;
+}
